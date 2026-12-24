@@ -14,8 +14,11 @@ canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index
 .card{position:relative;z-index:2;width:100%;max-width:430px;padding:44px 28px 26px;border:1px solid #d8bd8388;border-radius:220px 220px 14px 14px;background:linear-gradient(#0b1a34f2,#081428f5);box-shadow:0 30px 70px #0008,0 0 60px #d8bd8322}
 .card::before{content:"";position:absolute;inset:8px;border:1px solid #d8bd8340;border-radius:inherit;pointer-events:none}
 .tree{font-size:40px;filter:drop-shadow(0 0 12px var(--gold))}
-h1,h2{font-weight:600;font-style:italic;color:var(--pale);line-height:1.15;text-wrap:balance}
-h1{font-size:clamp(31px,9vw,40px);margin:8px 0 14px}
+h1,h1 {
+  color: #e7c78b;
+  font-size: 29px;
+  margin-bottom: 14px;
+}h2{font-weight:600;font-style:italic;color:var(--pale);line-height:1.15;text-wrap:balance}
 h2{font-size:25px;margin-bottom:14px}
 button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
 button:focus-visible{outline:2px solid var(--pale);outline-offset:5px}
